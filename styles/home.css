@@ -252,12 +252,11 @@ body {
     width: 95px;
     height: 145px;
     gap: 4px;
+    position: relative;
 }
 
 .badge-episode {
   position: absolute;
-  top: 12px;
-  left: 12px;
   background: rgba(15, 30, 147, 1);
   color: white;
     font-weight: 700;
@@ -266,8 +265,8 @@ body {
     padding: 1.9px 4.7px;
     border-radius: 12px;
     z-index: 2;
-    margin-top: 17px;
-    margin-left: 16px;
+    margin-top: 10px;
+    margin-left: 8px;
 }
 
 .img {
@@ -316,3 +315,79 @@ body {
   align-items: center;
 }
 
+.footer {
+  color: #fff;
+  padding: 24px 16px;
+  border-top: 2px solid #222;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-left: 20px;
+}
+
+.footer-brand img {
+  height: 24.75px;
+  gap: 12px;
+}
+
+.footer-brand p {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Menu */
+.footer-menu {
+  padding-top: 16px;
+}
+
+.footer-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Arrow hanya untuk mobile */
+.arrow {
+  font-size: 20px;
+}
+
+/* List disembunyikan di mobile */
+.footer-list {
+  display: none;
+  margin-top: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer-menu {
+    border: none;
+    padding-top: 0;
+  }
+
+  .footer-list {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 8px 40px;
+  }
+
+  .arrow {
+    display: none; 
+  }
+}
