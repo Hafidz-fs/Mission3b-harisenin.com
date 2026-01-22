@@ -74,7 +74,7 @@ body {
 .hero-content {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
   color: white;
 }
 
@@ -269,6 +269,33 @@ body {
     margin-left: 8px;
 }
 
+.badge-Top {
+  position: absolute;
+  width: 11px;
+  background: rgba(183, 31, 29, 1);
+  color: white;
+  line-height: 140%;
+  font-size: 6.68px;
+  border-radius: 1px;
+  z-index: 2;
+  margin-left: 80px;
+  min-width: 14.8px;
+  height: 21.8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center
+}
+
+.badge-text {
+  font-size: 11px;
+}
+
+.badge-number {
+  font-size: 14px;
+  font-weight: 600;
+}
+
 .img {
   border-radius: 3px;
 }
@@ -303,16 +330,21 @@ body {
   height: 40px;
   border-radius: 50%;
   cursor: pointer;
+  display: none
 }
 
 .nav-btn.left {
-  left: -20px;
+  left: -2px;
   align-items: center;
+  background: rgba(47, 51, 52, 1);
+  z-index: 2;
 }
 
 .nav-btn.right {
-  right: -20px;
+  right: -2px;
   align-items: center;
+  background: rgba(47, 51, 52, 1);
+  z-index: 2;
 }
 
 .footer {
