@@ -93,11 +93,9 @@ body {
   letter-spacing: 0.2px;
   font-weight: 500;
   width: 320px;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp : 2;
+  max-height: calc(1.4em * 2);
   overflow: hidden;
-}
+  }
 
 .hero-button {
   display: flex;
@@ -131,7 +129,7 @@ body {
   background: rgba(34, 40, 42, 1);
   color: white;
   padding: 6px 10px;
-  border-radius:480px;
+  border-radius:48px;
   border: none;
   gap: 6px;
   display: flex;
@@ -166,7 +164,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 28px;
 }
 
 .btn-volume {
@@ -191,7 +188,7 @@ body {
 
 .slider-wrapper {
   position: relative;
-  padding: 20px;
+  margin-top: 20px;
   display: flex;
   gap: 16px;
 }
@@ -287,6 +284,12 @@ body {
   text-align: center
 }
 
+.badge-vektor {
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+}
+
 .badge-text {
   font-size: 11px;
 }
@@ -334,14 +337,14 @@ body {
 }
 
 .nav-btn.left {
-  left: -2px;
+  left: -22px;
   align-items: center;
   background: rgba(47, 51, 52, 1);
   z-index: 2;
 }
 
 .nav-btn.right {
-  right: -2px;
+  right: -22px;
   align-items: center;
   background: rgba(47, 51, 52, 1);
   z-index: 2;
@@ -365,7 +368,7 @@ body {
   gap: 12px;
 }
 
-.footer-brand p {
+.footer-bradnd p {
   font-size: 12px;
   color: #aaa;
 }
@@ -403,6 +406,258 @@ body {
 }
 
 @media (min-width: 768px) {
+
+  .navbar {
+  height: 94px;
+  padding: 25px 80px;
+}
+
+.nav-left {
+  width: 520px;
+  gap: 80px;
+  font-size: 18px;
+}
+
+.avatar {
+  width: 76px;
+  height: 40px;
+}
+
+.hero-section {
+  height: 587px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1.440px;
+  gap: 10px;
+  object-fit: cover;
+}
+
+.hero-content {
+  gap: 40px;
+  position: absolute;
+  bottom: 180px;
+  left: 80px;
+}
+
+.content-1 {
+  font-size: 48px;
+  line-height: 110%;
+  width: 380px;
+}
+
+.content-2 {
+  font-size: 18px;
+  width: 668px;
+  overflow: visible;
+}
+
+.hero-button {
+  height: 45px;
+}
+
+.cta {
+  bottom: 70px;
+  left: 65px;
+}
+
+.btn-primary {
+  padding: 10px 26px;
+  height: 45px;
+}
+
+.btn-secondary {
+  padding: 10px 26px;
+  height: 45px;
+}
+
+.icon-info {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.8px solid white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-age {
+  height: 45px;
+  border-radius: 24px;
+  padding: 10px 26px;
+  font-size: 18px;
+}
+
+.btn-volume {
+  width: 44px;
+  height: 44px;
+  right: 60px;
+  bottom: 40px;
+}
+
+.movie-section {
+  width: 1.440px;
+  padding: 40px 80px;
+  gap: 32px;
+}
+
+.movie-section h3 {
+  font-size: 32px;
+  line-height: 110%;
+}
+
+.slider-wrapper {
+  gap: 28px;
+  position: relative;
+  padding: 0;
+}
+
+.movie-row {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.movie-card {
+  width: 309px;
+  height: 180px;
+  border-radius: 12px;
+  gap: 10px;
+  background: #1c2228;
+  position: relative;
+  overflow: hidden;
+}
+
+.movie-title {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.movie-content {
+  width: 485px;
+}
+
+.card-content {
+  width: 234px;
+  height: 365px;
+  gap: 10px;
+}
+
+.badge-episode {
+  padding: 4px 10px;
+  border-radius: 24px;
+  font-size: 14px;
+}
+
+.badge-Top {
+  position: absolute;
+  width: 31px;
+  height: 48px;
+  font-size: 14px;
+  margin-left: 200px;
+}
+
+.badge-text {
+  font-size: 11px;
+}
+
+.badge-number {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.img {
+  border-radius: 8px;
+}
+
+.movie-rating {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: white;
+  font-size: 14px;
+}
+
+.star {
+  color: white;
+}
+
+.nav-btn {
+  display: flex
+}
+
+.footer {
+  color: #fff;
+  padding: 24px 16px;
+  border-top: 2px solid #222;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-left: 20px;
+
+}
+
+.footer-brand img {
+  height: 24.75px;
+  gap: 12px;
+}
+
+.footer-brand p {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Menu */
+.footer-menu {
+  padding-top: 16px;
+  flex-direction: column;
+}
+
+.footer-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Arrow hanya untuk mobile */
+.arrow {
+  font-size: 20px;
+}
+
+/* List disembunyikan di mobile */
+.footer-list {
+  display: none;
+  margin-top: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
   .footer-container {
     flex-direction: row;
     justify-content: space-between;
@@ -415,7 +670,7 @@ body {
 
   .footer-list {
     display: grid;
-    grid-template-columns: repeat(2, auto);
+    grid-template-columns: repeat(4, auto);
     gap: 8px 40px;
   }
 
