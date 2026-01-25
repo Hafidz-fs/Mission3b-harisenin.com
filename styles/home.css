@@ -360,7 +360,6 @@ body {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  margin-left: 20px;
 }
 
 .footer-brand img {
@@ -368,13 +367,15 @@ body {
   gap: 12px;
 }
 
-.footer-bradnd p {
+.footer-brand p {
   font-size: 12px;
   color: #aaa;
 }
 
-/* Menu */
 .footer-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   padding-top: 16px;
 }
 
@@ -386,12 +387,10 @@ body {
   font-weight: 500;
 }
 
-/* Arrow hanya untuk mobile */
 .arrow {
   font-size: 20px;
 }
 
-/* List disembunyikan di mobile */
 .footer-list {
   display: none;
   margin-top: 12px;
@@ -399,7 +398,20 @@ body {
   padding: 0;
 }
 
+.footer-list-2 {
+  display: none;
+  margin-top: 12px;
+  list-style: none;
+  padding: 0;
+}
+
 .footer-list li {
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.footer-list-2 li {
   font-size: 13px;
   color: #ccc;
   margin-bottom: 8px;
@@ -601,80 +613,59 @@ body {
   display: flex
 }
 
-.footer {
-  color: #fff;
-  padding: 24px 16px;
-  border-top: 2px solid #222;
-}
-
-.footer-container {
+.footer-brand {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  margin-left: 20px;
-
+  gap: 26px;
+  margin-left: 50px;
 }
 
 .footer-brand img {
-  height: 24.75px;
-  gap: 12px;
+  width: 163px;
+  height: 44px;
+  gap: 4px;
 }
 
-.footer-brand p {
-  font-size: 12px;
-  color: #aaa;
-}
-
-/* Menu */
-.footer-menu {
-  padding-top: 16px;
-  flex-direction: column;
-}
-
-.footer-title {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 14px;
-  font-weight: 500;
-}
-
-/* Arrow hanya untuk mobile */
-.arrow {
-  font-size: 20px;
-}
-
-/* List disembunyikan di mobile */
-.footer-list {
-  display: none;
-  margin-top: 12px;
-  list-style: none;
-  padding: 0;
-}
-
-.footer-list li {
+.footer-list-2 li {
   font-size: 13px;
   color: #ccc;
   margin-bottom: 8px;
+  gap: 13px;
 }
 
   .footer-container {
+    align-items: center;
     flex-direction: row;
     justify-content: space-between;
   }
 
   .footer-menu {
+    gap: 160px;
     border: none;
     padding-top: 0;
+    display: flex;
+    flex-direction: row;
   }
 
   .footer-list {
     display: grid;
     grid-template-columns: repeat(4, auto);
-    gap: 8px 40px;
+    gap: 13px 40px;
+  }
+
+  .footer-list-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 13px 40px;
+  }
+
+  .footer-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
   }
 
   .arrow {
-    display: none; 
+    display: none;
   }
 }
